@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <meta name="description" content="《英雄：亵渎》是一款西幻剧情战棋游戏。跟随罗德探索白鸦河谷，在第七夜守卫银脊。浏览故事篇章、场景原画与实机画面。">
+  <title>英雄：亵渎 | 游戏官方网站</title>
+  <link rel="icon" href="crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q9 3 2 4v15q7-1 10 2 3-3 10-2V4q-7-1-10 2v15"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><path d="M10 7.5v9l7-4.5z" stroke="none" fill="currentColor"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#home"><img src="crest.svg" alt="">英雄：亵渎</a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#home" aria-current="location">首页</a>
+      <a href="#world">世界观</a>
+      <a href="#heroes">英雄志</a>
+      <a href="#story">故事篇章</a>
+      <a href="#scenes">实机画面</a>
+      <a href="#journal">开发日志</a>
+    </nav>
+    <button id="about" aria-haspopup="dialog"><svg><use href="#book"/></svg>游戏简介</button>
+    <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+  </header>
+  <main>
+    <section id="home" aria-label="首页原画轮播">
+      <div class="art">
+        <img src="assets/ensemble.webp" alt="白鸦河谷的群雄" fetchpriority="high" class="current">
+        <img src="assets/white-raven-valley.webp" alt="白鸦河谷" aria-hidden="true">
+        <img src="assets/c1-night-muster.jpg" alt="银脊的夜色" aria-hidden="true">
+      </div>
+      <div class="lockup">
+        <h1 aria-label="英雄：亵渎"><span>英雄</span><svg viewBox="0 0 44 115" aria-hidden="true">
+          <path d="M22 0l5 9-3 5v13l17 4 2 6-4-2-12-1v51l-5 29-5-29V34l-12 1-4 2 2-6 17-4V14l-3-5z"/>
+          <path d="M22 39v65l3-19V37zm0-16 6 8-6 8-6-8z" fill="#82552b"/>
+          <path d="m22 27 3 4-3 4-3-4z" fill="#fff6d6"/>
+        </svg><span>亵渎</span></h1>
+        <p class="ornament">2.5D 剧情探索 <i></i> 回合制战棋</p>
+      </div>
+      <div class="controls">
+        <div class="switch">
+          <button class="circle prev" aria-label="上一幅原画"><svg><use href="#arrow"/></svg></button>
+          <span aria-live="polite"><b>01</b><em></em>03</span>
+          <button class="circle next" aria-label="下一幅原画"><svg><use href="#arrow"/></svg></button>
+        </div>
+        <button class="cta" data-film="07-trailer" aria-haspopup="dialog"><svg><use href="#play"/></svg>观看宣传片</button>
+        <button id="open-art" aria-haspopup="dialog"><svg><use href="#expand"/></svg>欣赏原画</button>
+      </div>
+      <a class="scroll-down" href="#world" aria-label="走进白鸦河谷"><svg viewBox="0 0 40 20"><path d="m4 3 16 9L36 3m-24 9 8 5 8-5"/></svg></a>
+    </section>
+    <section id="world" class="panel" aria-label="世界观">
+      <div class="atlas">
+        <div class="choices" role="group" aria-label="选择地区">
+          <button aria-pressed="true">白鸦河谷</button>
+          <button aria-pressed="false">莱顿</button>
+          <button aria-pressed="false">圣光城</button>
+        </div>
+        <div aria-live="polite">
+          <article>
+            <h2>白鸦河谷</h2>
+            <p>银脊的老人管身后的山叫作「伏龙」。沿山脊向南，水草渐深，旧磨坊的水轮一刻不停。丰收祭刚过，河滩上多了一排排脚印，只有来路，没有归途。</p>
+          </article>
+          <article hidden>
+            <h2>莱顿</h2>
+            <p>莱顿靠河运养活了整座城。如今粮船断了，城头还飘着王国的旗，赶来解围的却是公国的骑兵。谁能让仓门再度打开，谁就能让城里人听他说话。</p>
+          </article>
+          <article hidden>
+            <h2>圣光城</h2>
+            <p>相传创世神分化为诸神，自此诸神各自争取凡人的信仰。在圣光大教堂里，连人间的君王也要俯身，从教皇手中领受王冠。</p>
+          </article>
+        </div>
+        <button class="frame" aria-haspopup="dialog" aria-label="放大地区原画">
+          <img src="assets/white-raven-valley.webp" alt="白鸦河谷全景" loading="lazy">
+          <img src="assets/03-06-leyton-region-oil.jpg" alt="莱顿与周边村落" loading="lazy" hidden>
+          <img src="assets/03-07-holy-cathedral-nave.jpg" alt="圣光大教堂中殿" loading="lazy" hidden>
+          <svg><use href="#expand"/></svg>
+        </button>
+      </div>
+    </section>
+    <section id="heroes" class="panel" aria-labelledby="heroes-title">
+      <h2 id="heroes-title" class="ornament">英雄志</h2>
+      <div class="cast">
+        <button class="frame" aria-label="放大人物立绘" aria-haspopup="dialog">
+          <img src="assets/rod-shielded.png" alt="罗德与旧钢面圆盾" loading="lazy">
+          <img src="assets/valei.png" alt="瓦蕾·冬枝" loading="lazy" hidden>
+          <img src="assets/grom.png" alt="格罗姆·铁砧" loading="lazy" hidden>
+          <img src="assets/ofi-golden-left.png" alt="奥菲·埃斯特" loading="lazy" hidden>
+          <svg><use href="#expand"/></svg>
+        </button>
+        <div class="profiles">
+          <div class="choices" role="group" aria-label="选择人物">
+            <button aria-pressed="true">罗德</button>
+            <button aria-pressed="false">瓦蕾</button>
+            <button aria-pressed="false">格罗姆</button>
+            <button aria-pressed="false">奥菲</button>
+          </div>
+          <div aria-live="polite">
+            <article>
+              <h3>罗德</h3><small>银脊村　·　剑士</small>
+              <p>去东门接岗前，罗德在铁匠铺领到了一面旧盾。七天后，等他有机会跟着骑士团离开故乡，他还有件事得问清楚。</p>
+              <p>他走以后，谁来接东门的岗？</p>
+            </article>
+            <article hidden>
+              <h3>瓦蕾·冬枝</h3><small>森林精灵　·　巡林者</small>
+              <p>东岸的林路上，瓦蕾比任何人都早发现了亡灵的踪迹。在她看来，这群人类能做的最明智的事，就是躲到她身后。</p>
+              <p>想让她听你指挥，得先赢她一回。</p>
+            </article>
+            <article hidden>
+              <h3>格罗姆·铁砧</h3><small>山炉诸邦　·　银脊铁匠</small>
+              <p>这位来自山炉诸邦的矮人在银脊开了间铁匠铺。听说罗德要出村探路，他把一面旧钢盾从铺里找了出来。</p>
+              <p>罗德还没开口，盾已经递到了手边。</p>
+            </article>
+            <article hidden>
+              <h3>奥菲·埃斯特</h3><small>金渡大公国　·　黄金狮骑士团</small>
+              <p>奥菲率领金狮旗下的骑士赶到银脊。往前是堆满撤离车队的驿道，身后还有整支骑兵等着通过。</p>
+              <p>一个熟悉山路的年轻人，在值房里画下了另一条路。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="story" class="panel" aria-labelledby="story-title">
+      <h2 id="story-title" class="ornament">故事篇章</h2>
+      <div class="chapters">
+        <div class="words">
+          <div class="choices" role="group" aria-label="选择章节">
+            <button aria-pressed="true">第一章</button>
+            <button aria-pressed="false">第二章</button>
+          </div>
+          <div aria-live="polite">
+            <article>
+              <h3>死者叩门</h3>
+              <p>送柴的村民从河边一路跑回来。他看见成排的白骨走进河里，又从对岸一列列走了上来。</p>
+              <p>第七夜，亡灵大军就会抵达银脊。你是村里的年轻剑士罗德，手里只有铁匠送的一面旧盾。趁天还亮，和米娅、托马一起出发，去找愿意守住村口的人。</p>
+            </article>
+            <article hidden>
+              <h3>无主之城</h3>
+              <p>通往莱顿的粮车迟迟未到。驿道上横着翻倒的货车，北埠还有人等着把证词交到你手里。</p>
+              <p>加入奥菲麾下，指挥金狮旗下的骑兵夺回石桥。或是做一名独立向导，带上愿意同行的旧友，沿粮道追到河仓。这一回，你要为整座城找回口粮。</p>
+            </article>
+          </div>
+        </div>
+        <button class="frame" aria-label="放大章节原画" aria-haspopup="dialog">
+          <img src="assets/c1-night-muster.jpg" alt="亡灵迫近银脊村口">
+          <img src="assets/c2-leyton-gate.jpg" alt="奥菲一行来到莱顿城下" loading="lazy" hidden>
+          <svg><use href="#expand"/></svg>
+        </button>
+      </div>
+    </section>
+    <section id="scenes" class="panel" aria-labelledby="scenes-title">
+      <h2 id="scenes-title" class="ornament">实机画面</h2>
+      <div class="gallery">
+        <button class="frame" aria-label="放大当前实机画面" aria-haspopup="dialog">
+          <img src="assets/explore.webp" alt="银脊村的石板路与木屋" loading="lazy">
+          <img src="assets/dialogue.webp" alt="罗德与霍尔特商议侦察路线" loading="lazy" hidden>
+          <img src="assets/battle.webp" alt="枯木林的六角格战场" loading="lazy" hidden>
+          <img src="assets/leyton.webp" alt="罗德在莱顿城郊与卫兵交谈" loading="lazy" hidden>
+          <img src="assets/03-02b-ashgate-siege-battle.jpg" alt="灰门堡西门攻城战" loading="lazy" hidden>
+          <svg><use href="#expand"/></svg>
+        </button>
+        <div class="choices" role="group" aria-label="选择实机画面">
+          <button aria-pressed="true">村落探索</button>
+          <button aria-pressed="false">剧情抉择</button>
+          <button aria-pressed="false">六角格战斗</button>
+          <button aria-pressed="false">莱顿城郊</button>
+          <button aria-pressed="false">灰门堡攻城</button>
+        </div>
+        <div class="captions" aria-live="polite">
+          <article><p>沿石板路寻找熟悉的面孔。离村前，记得去铁匠铺看看。</p></article>
+          <article hidden><p>北路与南路只能先探一处。和霍尔特谈过后，决定从哪里出发。</p></article>
+          <article hidden><p>在六角格上轮流行动。让前排护住弓手，把反击留给逼近的亡灵。</p></article>
+          <article hidden><p>穿过军棚前往河仓，追查消失的粮运。军籍与向导各有自己的路。</p></article>
+          <article hidden><p>灰门堡的守军在西门集结。把握骑兵突进的时机，为后续部队打开通路。</p></article>
+        </div>
+        <button class="watch" data-film="08-gameplay" aria-haspopup="dialog"><svg><use href="#play"/></svg>观看战斗实录</button>
+      </div>
+    </section>
+    <section id="journal" aria-labelledby="journal-title">
+      <h2 id="journal-title" class="ornament">开发日志</h2>
+      <div class="notes">
+        <details open>
+          <summary><time datetime="2026-12-12">2026.12.12</time>从银脊到雾根驿站</summary>
+          <p>守村后的旅程有了新衔接。先和米娅、托马分别谈好去留，再到广场交图。无论加入军籍还是当独立向导，都可以沿驿道重返银脊。</p>
+        </details>
+        <details>
+          <summary><time datetime="2026-12-12">2026.12.12</time>艾莉西亚的圣言打击</summary>
+          <p>法术飞行时间现在随目标距离变化。近处的敌人更快受到打击，远处的光矢仍有清楚的飞行轨迹，命中音效跟着光矢落点响起。</p>
+        </details>
+        <details>
+          <summary><time datetime="2026-12-12">2026.12.12</time>横屏触控的第一次尝试</summary>
+          <p>我们正在为手机调整探索与战斗操作。左手摇杆控制行走，长按查看详情，打开旅程菜单时角色会停下。目前仍在测试，尚未开放手机下载。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#home"><img src="crest.svg" alt="">英雄：亵渎</a>
+    <p>游戏开发中，画面与内容以正式版本为准。</p>
+    <!-- 公开上线时在此居中放置实际主办者信息、工信部备案号及链接，公安备案通过后加入平台生成的图标及链接。 -->
+  </footer>
+  <dialog id="cinema" aria-labelledby="film-title">
+    <div><h2 id="film-title"></h2>
+      <form method="dialog"><button class="circle" aria-label="关闭视频" autofocus><svg><use href="#cross"/></svg></button></form>
+    </div>
+    <video controls playsinline preload="none"></video>
+    <p hidden role="status">浏览器暂时无法播放。<a download>保存视频到本地</a></p>
+  </dialog>
+  <dialog id="intro" aria-labelledby="intro-title">
+    <form method="dialog"><button class="circle" aria-label="关闭简介" autofocus><svg><use href="#cross"/></svg></button></form>
+    <img src="assets/white-raven-valley.webp" alt="白鸦河谷的山脉、村落与河流">
+    <div>
+      <h2 id="intro-title">英雄：亵渎</h2>
+      <p>在王冠与教会共同统治的土地上，诸神争夺着凡人的信仰。对白鸦河谷的罗德来说，眼下最要紧的事，是让家乡熬过第七个夜晚。</p>
+      <p>在这款西幻战棋游戏中，你将沿驿道探索村镇，和旧友商量去留。在六角格战场上，安排盾卫挡住来敌，为身后的同伴争取一次反击的机会。</p>
+      <a href="#scenes">查看实机画面 <svg><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-label="查看大图">
+    <form method="dialog"><button class="circle" aria-label="关闭大图" autofocus><svg><use href="#cross"/></svg></button></form>
+    <img alt="">
+    <div>
+      <button class="circle prev" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+      <span aria-live="polite"></span>
+      <button class="circle next" aria-label="下一张"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
